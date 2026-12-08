@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,6 +23,7 @@
     <h1>Our Bakery Products</h1>
     <section>
       <h2>Breads</h2>
+      <button type="button" class="favorite-button" data-product="breads" aria-pressed="false">Add breads to favorites</button>
       <img src="Bakery_c/bakery-bread_c.png"
            alt="Rustic bread loaves arranged in a bakery display">
       <p>Country bread and sourdough: $5-$9 per loaf.</p>
@@ -34,12 +36,19 @@
     </section>
     <section>
       <h2>Pastries</h2>
+      <button type="button" class="favorite-button" data-product="pastries" aria-pressed="false">Add pastries to favorites</button>
       <p>Cookies, croissants and seasonal pastries: $2-$5 each.</p>
     </section>
     <section>
       <h2>Cakes</h2>
+      <button type="button" class="favorite-button" data-product="cakes" aria-pressed="false">Add cakes to favorites</button>
       <p>Celebration cakes in seasonal flavors: $25-$60.</p>
       <p>Prices are estimates; request a quote for custom orders.</p>
+    </section>
+    <section class="favorites-panel" aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your Favorites</h2>
+      <p id="favorites-status" role="status">No favorites yet.</p>
+      <ul id="favorites-list"></ul>
     </section>
     <a href="contact.html">Ask about products or pre-order</a>
   </main>
